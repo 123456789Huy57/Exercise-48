@@ -1,0 +1,179 @@
+<html>
+    <head>
+        <title> Tiêu đề trang</title>
+    </head>
+    <body style="background-color: cornflowerblue; font-family: Arial;">
+        <form action="process_register.html" method="get" name="register_form" onsubmit="return handleSubmit()">
+        <img src ="images/Jackson.gif" style="display: block; margin-left: auto; margin-right: auto;">
+        <h1 style="text-align: center;"> REGISTRATION FORM </h1>
+        <p style="text-align: center;"> Register your Jackson Electronics products here </p>
+        <table border="0" align="center" style="margin: auto; border-bottom: 1px solid black;" cellpadding="10" cellspacing="0" width="900px">
+
+         <tr>
+            <td>
+                <label for="firstname">First Name:</label>
+            </td>
+            <td>
+                <input type="text" id="firstname" name="firstname" >
+            </td>
+        
+            <td>
+                <label for="lastname">Last Name:</label>
+            </td>
+            <td>
+                <input type="text" id="lastname" name="lastname" >
+            </td>
+         </tr>
+        <tr>
+            <td>
+                <label for="Address #1">Address #1:</label>
+            </td>
+            <td colspan="3">
+                <input type="text" id="address1" name="address1" size="50" >
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="Address #2">Address #2:</label>
+            </td>
+            <td colspan="3">
+                <input type="text" id="address2" name="address2" size="50" >
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="City">City:</label>
+            </td>
+            <td>
+                <input type="text" id="city" name="city" >
+            </td>
+            <td>
+                <label for="State">State:</label>
+            </td>
+            <td>
+                <input type="text" id="state" name="state" >
+            </td>
+            <td>
+                <label for="Zipcode">Zip:</label>
+            </td>
+            <td>
+                <input type="text" id="zipcode" name="zipcode" >
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="Country">Country:</label>
+            </td>
+            <td colspan="3">
+                <input type="text" id="country" name="country" value="United States" size="20" >
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4" style="padding: 0;">
+            <hr style="border: 1px solid black;">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="Product">Product:</label>
+            </td>
+            <td>
+                <select id="product" name="product">
+                    <option>ScanMaster</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="date">Date Purchased:</label>
+            </td>
+            <td>
+                <input type="text" id="date" name="date">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="serial">Serial #:</label>
+            </td>
+            <td>
+                <input type="text" id="serial" name="serial">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="use">Use for:</label>
+            </td>
+            <td colspan="3">
+        <table border="0" cellpadding="2" cellspacing="0">
+        <tr>
+            <td style="padding-right: 60px;">
+                <input type="radio" name="use" value="Home"> Home
+            </td>
+            <td>
+                <input type="radio" name="use" value="Educational Institution"> Educational Institution
+            </td>
+        </tr>
+        <tr>
+            <td style="padding-right: 60px;">
+                <input type="radio" name="use" value="Business" checked> Business
+            </td>
+            <td>
+                <input type="radio" name="use" value="Other"> Other
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="radio" name="use" value="Government"> Government
+            </td>
+        </tr>
+        </table>
+            </td> 
+        <tr>
+            <td>
+                System:
+            </td>
+            <td colspan="3">
+        <table border="0" cellpadding="2" cellspacing="0">
+        <tr>
+            <td style="padding-right: 60px;">
+                <input type="checkbox" name="system" value="Windows"> Windows
+            </td>
+            <td>
+                <input type="checkbox" name="system" value="UNIX"> UNIX
+            </td>
+        </tr>
+        <tr>
+            <td style="padding-right: 60px;">
+                <input type="checkbox" name="system" value="Macintosh"> Macintosh
+            </td>
+            <td>
+                <input type="checkbox" name="system" value="Other"> Other
+            </td>
+        </tr>
+        </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4" style="padding: 0;">
+            <hr style="border: 1px solid black;">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Comments:
+            </td>
+            <td colspan="3">
+                <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4" align="center" style="padding-top: 10px;">
+                <input type="submit" value="Click to register">
+                <input type="reset" value="Click to cancel">
+            </td>
+            </tr>   
+        </table>
+        </form>
+    </body>
+</html>
+                
